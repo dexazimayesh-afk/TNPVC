@@ -1,0 +1,8 @@
+{
+  "name": "TNPVC Interiors Mobile",
+  "description": "Professional mobile application for TNPVC Interiors, specializing in premium PVC residential and commercial interior solutions.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
